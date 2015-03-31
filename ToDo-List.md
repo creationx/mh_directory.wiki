@@ -8,5 +8,6 @@ Following functions are planned
 * Frontend-Registration
 * Frontend-Management
     * Edit entries in FE
+* Search
 
 Any ideas? 
