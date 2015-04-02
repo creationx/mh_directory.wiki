@@ -12,7 +12,7 @@ This is required for the "3-Way-View". Categorise your entries in this Sections.
 
 # Add Plugin to a Site
 
-You can choose here between the "3-Way" and the "All"-View.
+You can choose here between the "3-Way", "All" and the "Alphabetical"-View.
 
 ![](http://mh-dev.de/mh_directory/backend_plugin.png)
 
