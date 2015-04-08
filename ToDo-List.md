@@ -12,4 +12,5 @@ Following functions are planned
 * Entries
     * [ ] Opening hours
 * [ ] Categories
+
 Any ideas? 
