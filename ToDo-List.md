@@ -1,6 +1,6 @@
 Following functions are planned
 * [x] Alphabetical Menu 
-* [x ] Backend-Module
+* [x] Backend-Module
     * [x] Import for old Extension (mh_branchenbuch)
     * [x] Statistics (always nice to have!)
 * [ ] Filter for "All"-Module
