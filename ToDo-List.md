@@ -11,5 +11,5 @@ Following functions are planned
 * [ ] Search
 * Entries
     * [ ] Opening hours
-
+* [ ] Categories
 Any ideas? 
