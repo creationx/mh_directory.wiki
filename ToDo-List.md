@@ -11,6 +11,12 @@ Following functions are planned
 * [ ] Search
 * Entries
     * [x] Opening hours
-* [ ] Categories
+    * [x] XING-Button (not yet released)
+    * [x] LinkedIn-Button (not yet released)
+    * [x] Twitter Timeline (not yet released)
+    * [x] Filter entries by category (not yet released)
+    * [ ] Custom Image 
+    * [ ] Sort entries by ...
+* [x] Categories (not yet released)
 
 Any ideas? 
