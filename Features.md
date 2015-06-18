@@ -8,7 +8,8 @@ See here a quick overview of the features
 ![](http://mh-dev.de/mh_directory/listview.png)
 ## Alphabetical-View
 ![](http://mh-dev.de/mh_directory/alphabetical.png)
-
+## Category-View
+![](http://mh-dev.de/mh_directory/category_view.png)
 ## Entries
 ### Types
 Different types, different features. You have to create at least one type for your directory. Control in every single type which features are for this entries are available. 
