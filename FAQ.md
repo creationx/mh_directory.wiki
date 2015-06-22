@@ -1,3 +1,7 @@
+**Q:** Checklist after every update
+
+**A:** 1) Re-Assign the plugin in the page (Frontend) 2) clear every cache 3) something wrong? Write a ISSUE here 
+
 **Q:** The Twitter Timeline does not displayed  
 
 **A:** You have to setup a Twitter Widget ID in the constants editor in TYPO3 (plugin.tx_mhdirectory.settings.twitter_widget_id). You should also allow the Twitter-Timeline for the type of entry.
